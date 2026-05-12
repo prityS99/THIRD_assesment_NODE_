@@ -1,0 +1,35 @@
+{
+  "roles": {
+    "ADMIN": {
+      "permissions": [
+        "view_all_authors",
+        "view_all_users",
+        "view_all_blogs",
+        "create_user",
+        "update_user",
+        "delete_user",
+        "update_user_role",
+        "activate_deactivate_blog",
+        "activate_deactivate_author",
+        "activate_deactivate_user",
+        "view_all_blogs",
+        "create_blogs",
+        "update_any_blog",
+        "delete_any_blog",
+        "view_categories",
+        "create_categories",
+        "update_categories",
+        "delete_categories"
+      ]
+    },
+    "USER": {
+      "permissions": [
+        "view_all_blogs",
+        "create_blogs",
+        "update_any_blog",
+        "delete_any_blog",
+        "view_categories"
+      ]
+    }
+  }
+}

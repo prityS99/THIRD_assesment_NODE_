@@ -1,0 +1,145 @@
+{
+  "info": {
+    "_postman_id": "ea551881-1a93-4205-884a-f4304e9c733b",
+    "name": "Assessment-3-Blog",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51335467",
+    "_collection_link": "https://go.postman.co/collection/51335467-ea551881-1a93-4205-884a-f4304e9c733b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Sumit R",
+              "type": "text",
+              "uuid": "4ce86a36-9d03-4263-8825-22095480b15c"
+            },
+            {
+              "key": "email",
+              "value": "sumit@gmail.com",
+              "type": "text",
+              "uuid": "6f0222af-a47b-42c4-af04-95880807a201"
+            },
+            {
+              "key": "password",
+              "value": "Sumit#123",
+              "type": "text",
+              "uuid": "c6ca4469-12da-4e46-854b-b09af4dc67fb"
+            },
+            {
+              "key": "role",
+              "value": "",
+              "type": "text",
+              "uuid": "0b951d38-daa8-40e7-99f7-e1e657ca6b6e",
+              "disabled": true
+            },
+            {
+              "key": "profileImage",
+              "type": "file",
+              "uuid": "a49138c2-748c-425b-866e-1dcc49b15764",
+              "src": "/C:/Users/Asus/Downloads/happy 1.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3008/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3008",
+          "path": [
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"prity@gmail.com\",\r\n    \"password\": \"Prity#123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3008/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3008",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "blogs- create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "My Second Blog",
+              "type": "text",
+              "uuid": "882a4d5a-601a-43d1-a427-e91c67c1cb12"
+            },
+            {
+              "key": "content",
+              "value": "Heyyy, there ... How are you?",
+              "type": "text",
+              "uuid": "f669b291-c930-49b4-99e3-0c00b6795e15"
+            },
+            {
+              "key": "coverImage",
+              "type": "file",
+              "uuid": "7c80af55-f13f-4ead-8a7c-b441f89ab383",
+              "src": "/C:/Users/Asus/Downloads/pexels-tanhatamannasyed-36541740.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3008/blogs/create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3008",
+          "path": [
+            "blogs",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
